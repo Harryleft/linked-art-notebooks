@@ -6,9 +6,9 @@
 
 ## 快速链接
 
-- 从这里开始（中文）: `notebooks/00-README.ipynb`
+- 从这里开始（中文）: [中文入门笔记本](notebooks/00-README.ipynb)
 
-- 从这里开始（英文）: `notebooks-en/00-README.ipynb`
+- 从这里开始（英文）: [英文入门笔记本](notebooks-en/00-README.ipynb)
 
 
 
