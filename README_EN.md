@@ -6,9 +6,9 @@ A bilingual, executable Jupyter Notebook learning environment for the Linked Art
 
 ## Quick Links
 
-- Start here (中文): `notebooks/00-README.ipynb`
+- Start here (中文): [notebooks/00-README.ipynb](notebooks/00-README.ipynb)
 
-- Start here (English): `notebooks-en/00-README.ipynb`
+- Start here (English): [notebooks-en/00-README.ipynb](notebooks-en/00-README.ipynb)
 
   
 
@@ -135,7 +135,7 @@ Open: `00-README.ipynb`
 
 1. Start (English): `notebooks-en/00-README.ipynb`
 2. Core overview: `notebooks-en/model/index.ipynb`
-3. First hands-on modeling: `notebooks-en/model/object/production.ipynb`
+3. First hands-on modeling: `notebooks-en/model/object/production/index.ipynb`
 
 ### Intermediate
 
